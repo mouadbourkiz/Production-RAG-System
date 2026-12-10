@@ -1,5 +1,3 @@
-"creating tables"
-
 CREATE TABLE IF NOT EXISTS documents (
  id uuid PRIMARY KEY, tenant_id text NOT NULL, title text NOT NULL, owner_sub text NOT NULL,
  allowed_groups text[] NOT NULL, s3_key text NOT NULL UNIQUE,
